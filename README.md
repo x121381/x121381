@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/x121381/X/main/x-zeros-card.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/x121381/X/main/x-zeros-adaptive.svg">
-  <img alt="X made of zeros" src="https://raw.githubusercontent.com/x121381/X/main/x-zeros-adaptive.svg" width="240">
-</picture>
+<img alt="X made of zeros" src="https://raw.githubusercontent.com/x121381/X/main/x-zeros-github.svg" width="240">
 
 ### X
 
