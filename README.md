@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/x121381/X/main/variants/huge/huge-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/x121381/X/main/variants/huge/huge-light.svg">
-  <img alt="X made of zeros" src="https://raw.githubusercontent.com/x121381/X/main/variants/huge/huge-light.svg" width="460">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/x121381/X/main/variants/huge/huge-dark-bg.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/x121381/X/main/variants/huge/huge-light-bg.svg">
+  <img alt="X made of zeros" src="https://raw.githubusercontent.com/x121381/X/main/variants/huge/huge-light-bg.svg" width="460">
 </picture>
 
 ### X
